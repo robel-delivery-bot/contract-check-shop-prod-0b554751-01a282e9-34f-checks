@@ -10,5 +10,17 @@
     "created_at": "2026-12-17T07:32:09.702687+00:00",
     "closed_at": "2026-12-17T07:32:10.235106+00:00",
     "commit_sha": "c9cd189b60f8172d35266aaba96a69c8fea41316"
+  },
+  {
+    "issue_number": 2,
+    "title": "Holdout suite & mutation audit for 1.0.0",
+    "body": "Covers 7 checks from mold rules.",
+    "stage": "evaluate",
+    "run_id": "01a282e9-34f1-779b-9ddd-61bca7002a77",
+    "status": "closed",
+    "url": "https://github.com/robel-delivery-bot/contract-check-shop-prod-0b554751-01a282e9-34f-checks/issues/2",
+    "created_at": "2026-12-17T07:32:46.261026+00:00",
+    "closed_at": "2026-12-17T07:32:46.784494+00:00",
+    "commit_sha": "53185016e215dc578fdb3e871684872344dcd597"
   }
 ]
